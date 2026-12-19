@@ -24,6 +24,8 @@
     dest: /tmp/beszel-hub.tar.gz
     force: true
     mode: u=rw,g=,o=
+  retries: 3
+  delay: 5
 
 - name: hub_present | Extract Beszel hub tarball
   when: not ansible_check_mode

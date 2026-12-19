@@ -1,0 +1,5 @@
+---
+bugfixes:
+  - >-
+    community.beszel.agent, community.beszel.hub - Retry the download of the Beszel binary up to three times, so a
+    brief network or GitHub failure no longer fails the role.
